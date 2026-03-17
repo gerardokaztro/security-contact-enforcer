@@ -1,0 +1,21 @@
+# Terraform
+*.hcl
+*.tfvars
+.terraform/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Lambda package y ZIP — se regeneran con make build
+src/package/
+src/*.zip
+
+# Archivos de respuesta de pruebas
+response.json
+
+# Binarios de macOS que no corren en Lambda
+*.so
